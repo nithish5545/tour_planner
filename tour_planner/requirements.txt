@@ -1,6 +1,0 @@
-Flask
-mysql-connector-python
-Werkzeug
-reportlab
-python-dotenv
-gunicorn
